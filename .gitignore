@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules
+.next
+out
+build
+coverage
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# env files (the example is committed)
+.env
+.env.*
+!.env.example
+
+# logs and OS files
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
